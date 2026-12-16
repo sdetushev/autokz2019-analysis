@@ -10,6 +10,7 @@
 | [autokz2019_analysis.ipynb](autokz2019_analysis.ipynb) | Очистка, проверки, анализ, графики и выводы |
 | [autokz2019_clean.csv](autokz2019_clean.csv) | Очищенный датасет, 21 225 строк и 17 столбцов |
 | [figures/](figures/) | Графики в PNG |
+| [otchet_autokz2019.pdf](otchet_autokz2019.pdf) | Отчёт с описанием очистки, результатами анализа и рекомендациями |
 
 
 ## Особенности данных
